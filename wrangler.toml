@@ -1,0 +1,14 @@
+name = "geolocator"
+main = "src/index.js"
+compatibility_date = "2024-11-01"
+
+[vars]
+ENVIRONMENT = "production"
+
+# Secrets — set via:
+# wrangler secret put OPENAI_API_KEY
+# wrangler secret put GOOGLE_PLACES_API_KEY
+
+# Rate limiting is configured as a WAF rule in the Cloudflare dashboard:
+# Security → WAF → Rate limiting rules → Create rule
+# Recommended: 60 requests / 60 seconds per IP on the Worker route
